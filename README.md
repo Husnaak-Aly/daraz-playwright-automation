@@ -1,4 +1,4 @@
-# 🎭 Daraz.pk UI Automation – Playwright
+#  Daraz.pk UI Automation – Playwright
 
 **10Pearls Shine Internship – QA (Manual + Automation)**
 **Project:** Playwright Automation Project
